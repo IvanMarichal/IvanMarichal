@@ -1,18 +1,20 @@
 # Ivan Marichal
 
-I build quoting software and engineering tools for window and door manufacturing. Most of my work is in **VB.NET** and **SQL Server**. I also build web applications with **Next.js**, **TypeScript** and **React**.
+Full-stack software developer based in New Jersey.
 
-## How I approach configuration problems
+I work primarily with **.NET, TypeScript and SQL Server**, building web applications, backend services and software integrations.
 
-When several windows are joined together, a rating that works for one window may be invalid for the whole assembly. A change to the glass or the reinforcement can affect which ratings are available.
+My professional experience includes designing rules engines, developing APIs, implementing transactional data workflows and building applications with React and Next.js.
 
-I designed and implemented the structural rating logic in a product configurator. The challenge was keeping those decisions consistent as users edit a design, change their selections or reopen a saved quote.
+I'm particularly interested in software architecture, database design, distributed systems and understanding how software works beneath the abstractions we use every day.
 
-## Other work
+### Technologies
 
-- **Engineering tools** — Built a dashboard where engineers can review product rating coverage and investigate individual configurations.
-- **Pricing automation** — Built a tool that automates repetitive steps in setting up customer-specific pricing.
-
-My work repositories are private. I’m happy to discuss the design trade-offs behind these systems in English or Spanish.
+| | |
+|---|---|
+| **Languages** | VB.NET, C#, TypeScript, JavaScript, SQL |
+| **Web development** | React, Next.js |
+| **Databases** | Microsoft SQL Server |
+| **Tools** | Git, PowerShell, Vitest |
 
 [LinkedIn](https://www.linkedin.com/in/ivan-marichal/) · [Email](mailto:ivanmarichalus@gmail.com)
