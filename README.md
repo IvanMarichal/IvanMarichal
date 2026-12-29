@@ -11,7 +11,6 @@ I'm particularly interested in software architecture, database design, distribut
 ### Technologies
 
 | | |
-|---|---|
 | **Languages** | VB.NET, C#, TypeScript, JavaScript, SQL |
 | **Web development** | React, Next.js |
 | **Databases** | Microsoft SQL Server |
