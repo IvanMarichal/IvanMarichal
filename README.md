@@ -10,10 +10,11 @@ I'm particularly interested in software architecture, database design, distribut
 
 ### Technologies
 
-| | |
-| **Languages** | VB.NET, C#, TypeScript, JavaScript, SQL |
-| **Web development** | React, Next.js |
-| **Databases** | Microsoft SQL Server |
-| **Tools** | Git, PowerShell, Vitest |
+<table>
+  <tr><td><b>Languages</b></td><td>VB.NET, C#, TypeScript, JavaScript, SQL</td></tr>
+  <tr><td><b>Web development</b></td><td>React, Next.js</td></tr>
+  <tr><td><b>Databases</b></td><td>Microsoft SQL Server</td></tr>
+  <tr><td><b>Tools</b></td><td>Git, PowerShell, Vitest</td></tr>
+</table>
 
 [LinkedIn](https://www.linkedin.com/in/ivan-marichal/) · [Email](mailto:ivanmarichalus@gmail.com)
