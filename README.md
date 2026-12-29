@@ -2,7 +2,7 @@
 
 Full-stack software developer based in New Jersey.
 
-I work primarily with **.NET, TypeScript and SQL Server**, building web applications, backend services and software integrations.
+I work primarily with **.NET, Next.js, TypeScript and SQL Server**, building web applications, backend services and software integrations.
 
 My professional experience includes designing rules engines, developing APIs, implementing transactional data workflows and building applications with React and Next.js.
 
